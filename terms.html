@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wonders Galaxy — Terms of Use</title>
+  <style>
+  :root { color-scheme: light dark; --fg: #111; --bg: #fafafa; --muted: #555; --accent: #1a5cff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #eee; --bg: #121212; --muted: #aaa; --accent: #6ea8ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.55; }
+  header { padding: 1rem 1.25rem; border-bottom: 1px solid #ccc3; }
+  h1 { margin: 0 0 .35rem; font-size: 1.35rem; }
+  .meta { color: var(--muted); font-size: .9rem; }
+  nav { margin-top: .75rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+  nav a, nav button { font: inherit; padding: .35rem .75rem; border-radius: 999px; border: 1px solid #ccc6; background: transparent; color: var(--fg); text-decoration: none; cursor: pointer; }
+  nav a.active, nav button.active { background: var(--accent); color: #fff; border-color: transparent; }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.25rem; }
+  section { display: none; }
+  section.active { display: block; }
+  section[dir="rtl"] { text-align: right; }
+  footer { max-width: 42rem; margin: 2rem auto; padding: 1rem 1.25rem; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Wonders Galaxy</h1>
+    <p class="meta">Version 1.2.2 · <a href="mailto:wondersgalaxy@outlook.com">wondersgalaxy@outlook.com</a></p>
+    <nav>
+      <button type="button" class="active" data-lang="en">English</button>
+      <button type="button" data-lang="ar">العربية</button>
+    </nav>
+  </header>
+  <main>
+    <section id="en" class="active" lang="en">
+      <h2>Terms of Use</h2>
+    <p>Wonders Galaxy is a launcher on your phone. Opening an app from a card opens that app. Your layout, looks, favorites, goals, chats, notes, and usage summaries are stored on the device as described in the Privacy Policy.</p>
+    <p>Wonder AI is off by default. When you turn it on and agree on the consent sheet, Wonder Man chat uses Google Gemini through Firebase AI Logic as described in the Privacy Policy. If you decline, Wonder AI stays off and Home, apps, and notes keep working. News loads public headlines from Google News RSS when you use that section.</p>
+    <p>Optional features use the permissions described in the Privacy Policy (usage access, accessibility for app limits, overlay for limit screens, notifications, microphone for voice input, contacts for local search only). You choose each permission in Android settings.</p>
+    <p>You can stop using Wonders Galaxy by choosing another home app or uninstalling it. Uninstalling does not remove your other apps.</p>
+    <p>Support: wondersgalaxy@outlook.com</p>
+    </section>
+    <section id="ar" lang="ar" dir="rtl">
+      <h2>شروط الاستخدام</h2>
+    <p>Wonders Galaxy مشغّل رئيسي على هاتفك. فتح تطبيق من بطاقة يفتح ذلك التطبيق. التخطيط والمظهر والمفضلة والأهداف والمحادثات والملاحظات وملخصات الاستخدام تُخزَّن على الجهاز كما في سياسة الخصوصية.</p>
+    <p>Wonder AI مغلق افتراضيًا. عند التفعيل والموافقة على ورقة الموافقة، يستخدم Wonder Man Google Gemini عبر Firebase AI Logic كما في سياسة الخصوصية. إذا رفضت، يبقى Wonder AI مغلقًا وتستمر الصفحة الرئيسية والتطبيقات والملاحظات. تحمّل الأخبار عناوين عامة من Google News RSS عند استخدام ذلك القسم.</p>
+    <p>الميزات الاختيارية تستخدم الصلاحيات الموضّحة في سياسة الخصوصية (صلاحية الاستخدام، إمكانية الوصول للحدود، العرض فوق التطبيقات، الإشعارات، الميكروفون للصوت، جهات الاتصال للبحث المحلي فقط). أنت تختار كل صلاحية من إعدادات Android.</p>
+    <p>يمكنك التوقف باختيار مشغّل رئيسي آخر أو إلغاء التثبيت. إلغاء التثبيت لا يحذف تطبيقاتك الأخرى.</p>
+    <p>الدعم: wondersgalaxy@outlook.com</p>
+    </section>
+  </main>
+  <footer>Wonders Galaxy · com.wondersgalaxy.launcher</footer>
+  <script>
+    const nav = document.querySelector('nav');
+    const sections = { en: document.getElementById('en'), ar: document.getElementById('ar') };
+    nav.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-lang]');
+      if (!btn) return;
+      const lang = btn.dataset.lang;
+      nav.querySelectorAll('button').forEach(b => b.classList.toggle('active', b === btn));
+      Object.entries(sections).forEach(([k, el]) => el.classList.toggle('active', k === lang));
+      document.documentElement.lang = lang === 'ar' ? 'ar' : 'en';
+    });
+  </script>
+</body>
+</html>
