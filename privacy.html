@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wonders Galaxy — Privacy Policy</title>
+  <style>
+  :root { color-scheme: light dark; --fg: #111; --bg: #fafafa; --muted: #555; --accent: #1a5cff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #eee; --bg: #121212; --muted: #aaa; --accent: #6ea8ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.55; }
+  header { padding: 1rem 1.25rem; border-bottom: 1px solid #ccc3; }
+  h1 { margin: 0 0 .35rem; font-size: 1.35rem; }
+  .meta { color: var(--muted); font-size: .9rem; }
+  nav { margin-top: .75rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+  nav a, nav button { font: inherit; padding: .35rem .75rem; border-radius: 999px; border: 1px solid #ccc6; background: transparent; color: var(--fg); text-decoration: none; cursor: pointer; }
+  nav a.active, nav button.active { background: var(--accent); color: #fff; border-color: transparent; }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.25rem; }
+  section { display: none; }
+  section.active { display: block; }
+  section[dir="rtl"] { text-align: right; }
+  footer { max-width: 42rem; margin: 2rem auto; padding: 1rem 1.25rem; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Wonders Galaxy</h1>
+    <p class="meta">Version 1.2.2 · <a href="mailto:wondersgalaxy@outlook.com">wondersgalaxy@outlook.com</a></p>
+    <nav>
+      <button type="button" class="active" data-lang="en">English</button>
+      <button type="button" data-lang="ar">العربية</button>
+    </nav>
+  </header>
+  <main>
+    <section id="en" class="active" lang="en">
+      <h2>Privacy Policy</h2>
+    <p>Wonders Galaxy stores most of what you enter on this phone by default. Your profile name and photo, chosen apps, card looks, favorite scores, local coaching, usage summaries when usage access is on, saved goals, notes (local-notes.json), and Wonder Man chat history stay in this app&#x27;s storage on the device unless you turn on a feature that sends data as described below.</p>
+    <p>Optional permissions — you control each one in Android settings:</p>
+    <p>• Usage access (PACKAGE_USAGE_STATS): Off until you allow it. When on, Android screen-time data is read for launcher summaries, coaching, and app limits on this device only.</p>
+    <p>• Accessibility service (LimitAccessibilityService): Off until you enable it in Android settings. When on, the service notices only which app is in the foreground (window changes) to enforce app limits you configured. canRetrieveWindowContent is false: it never reads on-screen text, keystrokes, or window content.</p>
+    <p>• Display over other apps (SYSTEM_ALERT_WINDOW): Used so full-screen pause or block screens for your app limits can appear over other apps when a limit triggers.</p>
+    <p>• Notifications (POST_NOTIFICATIONS on Android 13+): Used only after you allow notifications, for Later snooze reminders and limit-related notices.</p>
+    <p>• Microphone (RECORD_AUDIO): Used only when you start voice input to Wonder Man. Audio is sent to Android&#x27;s speech recognizer (SpeechRecognizer), which may use Google or on-device speech processing on your phone to produce text; raw microphone audio is not sent to Wonders Galaxy servers.</p>
+    <p>• Contacts (READ_CONTACTS): Optional when you turn on Contacts in universal search. Contact names are matched only on this device; contacts are never uploaded.</p>
+    <p>Wonder AI is off until you turn it on in Settings and agree on the consent sheet. When Wonder AI is on, messages you send to Wonder Man and relevant context — such as app names on Home, saved goals, and usage numbers when usage access is also on — are sent to Google Gemini through Firebase AI Logic so Wonder Man can answer. Replies are written by Gemini; the on-screen assistant is still called Wonder Man. The app may try on-device processing when your phone supports it, then use Google&#x27;s cloud. If you decline the consent sheet, Wonder AI stays off and the rest of the launcher keeps working. Nothing is queued for background upload.</p>
+    <p>Firebase App Check with Google Play Integrity may send device and app attestation signals to Google to help protect backend APIs used by Wonder AI.</p>
+    <p>When you open News, the app fetches public headlines from Google News RSS based on interests you selected.</p>
+    <p>Settings includes Clear local usage data to delete saved usage summaries on the device.</p>
+    <p>Android may copy some app data into your Google account backup when backup is enabled on your device. Wonder Man chat files, saved goals, local-notes.json, and local usage summaries are excluded from automatic cloud backup. Other preferences may still be backed up by Android.</p>
+    <p>We do not silently train on your data or send it to the app developer for model training. Any future owner-bound training would require a separate opt-in.</p>
+    <p>Contact: wondersgalaxy@outlook.com</p>
+    <p>To clear your profile photo, open the menu and choose Remove photo. You can clear your name there too. Uninstalling Wonders Galaxy removes what it stored on this phone. Removing a card does not uninstall the other app.</p>
+    </section>
+    <section id="ar" lang="ar" dir="rtl">
+      <h2>سياسة الخصوصية</h2>
+    <p>يخزّن Wonders Galaxy معظم ما تدخله على هذا الهاتف افتراضيًا: الاسم والصورة، التطبيقات المختارة، مظهر البطاقات، المفضلة، التدريب المحلي، ملخصات الاستخدام عند تفعيل صلاحية الاستخدام، الأهداف المحفوظة، الملاحظات (ملف local-notes.json)، وسجل محادثات Wonder Man — كل ذلك في تخزين التطبيق على الجهاز ما لم تفعّل ميزة ترسل بيانات كما هو موضّح أدناه.</p>
+    <p>صلاحيات اختيارية — أنت تتحكم في كل واحدة من إعدادات Android:</p>
+    <p>• صلاحية الاستخدام (PACKAGE_USAGE_STATS): مغلقة حتى تسمح بها. عند التفعيل، يُقرأ وقت الشاشة من Android لملخصات المشغّل والتدريب وحدود التطبيقات على هذا الجهاز فقط.</p>
+    <p>• خدمة إمكانية الوصول (LimitAccessibilityService): مغلقة حتى تفعّلها من إعدادات Android. عند التفعيل، تلاحظ الخدمة فقط أي تطبيق في المقدمة (تغيّر النافذة) لتطبيق حدودك. canRetrieveWindowContent معطّل: لا تقرأ نص الشاشة ولا ضغطات المفاتيح ولا محتوى النوافذ.</p>
+    <p>• العرض فوق التطبيقات الأخرى (SYSTEM_ALERT_WINDOW): لإظهار شاشات الإيقاف أو المهلة ملء الشاشة عند تفعّل حد تطبيق.</p>
+    <p>• الإشعارات (POST_NOTIFICATIONS على Android 13+): بعد سماحك بالإشعارات فقط، لتذكيرات Later والحدود.</p>
+    <p>• الميكروفون (RECORD_AUDIO): عند بدء الإدخال الصوتي إلى Wonder Man فقط. يُرسل الصوت إلى مُعرّف كلام Android (SpeechRecognizer) الذي قد يستخدم Google أو معالجة على الجهاز لتحويل الكلام إلى نص؛ لا يُرسل صوت الميكروفون الخام إلى خوادم Wonders Galaxy.</p>
+    <p>• جهات الاتصال (READ_CONTACTS): اختياري عند تفعيل جهات الاتصال في البحث الشامل. تُطابَق الأسماء على الجهاز فقط؛ لا تُرفع جهات الاتصال.</p>
+    <p>Wonder AI مغلق حتى تفعّله من الإعدادات وتوافق على ورقة الموافقة. عند التفعيل، تُرسل رسائلك إلى Wonder Man والسياق ذي الصلة — مثل أسماء التطبيقات على الصفحة الرئيسية والأهداف وأرقام الاستخدام عند تفعيل صلاحية الاستخدام — إلى Google Gemini عبر Firebase AI Logic ليستطيع Wonder Man الرد. الردود من Gemini؛ الاسم على الشاشة يبقى Wonder Man. قد يجرّب التطبيق المعالجة على الجهاز عند دعم الهاتف، ثم سحابة Google. إذا رفضت الموافقة، يبقى Wonder AI مغلقًا ويستمر المشغّل. لا يوجد رفع في الخلفية.</p>
+    <p>قد يُرسل Firebase App Check مع Google Play Integrity إشارات تحقّق من الجهاز والتطبيق إلى Google لحماية واجهات Wonder AI.</p>
+    <p>عند فتح الأخبار، يجلب التطبيق عناوين عامة من خلاصة Google News RSS حسب اهتماماتك.</p>
+    <p>الإعدادات تتضمن مسح بيانات الاستخدام المحلية لحذف الملخصات المحفوظة.</p>
+    <p>قد ينسخ Android بعض بيانات التطبيق إلى نسخة Google الاحتياطية عند تفعيل النسخ. ملفات المحادثة والأهداف وlocal-notes.json وملخصات الاستخدام المحلية مستثناة من النسخ الاحتياطي السحابي التلقائي. قد تُنسخ تفضيلات أخرى.</p>
+    <p>لا ندرّب بصمت على بياناتك ولا نرسلها لمطوّر التطبيق لتدريب نماذج. أي تدريب مستقبلي يتطلب موافقة منفصلة.</p>
+    <p>للتواصل: wondersgalaxy@outlook.com</p>
+    <p>لحذف صورة الملف الشخصي، افتح القائمة واختر إزالة الصورة. يمكنك مسح اسمك هناك أيضًا. إلغاء التثبيت يحذف ما خزّنه على الهاتف. إزالة بطاقة لا تُلغي تثبيت التطبيق الآخر.</p>
+    </section>
+  </main>
+  <footer>Wonders Galaxy · com.wondersgalaxy.launcher</footer>
+  <script>
+    const nav = document.querySelector('nav');
+    const sections = { en: document.getElementById('en'), ar: document.getElementById('ar') };
+    nav.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-lang]');
+      if (!btn) return;
+      const lang = btn.dataset.lang;
+      nav.querySelectorAll('button').forEach(b => b.classList.toggle('active', b === btn));
+      Object.entries(sections).forEach(([k, el]) => el.classList.toggle('active', k === lang));
+      document.documentElement.lang = lang === 'ar' ? 'ar' : 'en';
+    });
+  </script>
+</body>
+</html>
